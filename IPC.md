@@ -11,11 +11,22 @@
  ###  4.客户端连接服务端，获取aidl接口的对象
      绑定服务 bindService，通过serviceConnection获取服务端连接的aidl对象
   
-  Test：客户端通过aidl对象，操作其定义好的方法，将数据传到服务端。代码见AIDLTestActivity。
   ![aidl流程图](https://github.com/RangerAnan/AndroidReView/blob/master/image/ipc/aidl%E6%B5%81%E7%A8%8B.png)  
+
+  Test：客户端通过aidl对象，操作其定义好的方法，将数据传到服务端。代码见AIDLTestActivity。
  
 ### Q&A
   1.aidl接口中in,out,inout是指什么？                                                                                         
   A：in和out分别表示客户端与服务端之间单向的数据流向，而inout表示两端可双向流通数据。  
+
+
+
+# 二、ContentProvider
+
+
+
+
+
+
 
 
