@@ -22,10 +22,13 @@
 
 
 # 二、ContentProvider
-
-
-
-
+  ## 使用contentProvider进行进程通信，核心也是binder。常见的我们访问系统提供的内容提供者，如通讯录信息。我们也可以自定义，供外部访问。自定义步骤如下：
+ ### 1.创建proView类，继承ContentProvider
+ ### 2.建库建表，实现MyProvider中重写的CRUD方法 
+ ### 3.清单文件注册MyProvider，注意设置authorities作为访问的唯一标识
+ ### 4.其他进程访问。
+`Uri uri = Uri.parse("content://com.review.android.provider");
+ getContentResolver().query(uri, null, null, null, null);`
 
 
 
