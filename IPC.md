@@ -27,14 +27,15 @@
  ### 2.建库建表，实现MyProvider中重写的CRUD方法 
  ### 3.清单文件注册MyProvider，注意设置authorities作为访问的唯一标识
  ### 4.其他进程访问。
-`Uri uri = Uri.parse("content://authorities");`
-`getContentResolver().query(uri, null, null, null, null);`
+`Uri uri = Uri.parse("content://authorities");
+ getContentResolver().query(uri, null, null, null, null);`
 
 
 # 三、Messager
 
-# 四、其他方式
-## Bundle、File、Socket 也可以进行跨进程通信，这里不做详述。
+# 四、总结
+### 1.在项目中aidl业务过多时，可以创建Binder连接池，通过业务码，针对性连接对应的binder，从而避免创建多个service。
+### 2.Bundle、File、Socket 也可以进行跨进程通信，各自特点如下：
 
-# 五、Binder连接池
+
 
