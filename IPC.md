@@ -36,6 +36,6 @@
 # 四、总结
 ### 1.在项目中aidl业务过多时，可以创建Binder连接池，通过业务码，针对性连接对应的binder，从而避免创建多个service。
 ### 2.Bundle、File、Socket 也可以进行跨进程通信，各自特点如下：
-
+![ipc总结](https://github.com/RangerAnan/AndroidReView/blob/master/image/ipc/ipc%E6%80%BB%E7%BB%93.png)
 
 
