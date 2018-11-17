@@ -19,7 +19,7 @@ getScrollX:
 
 ### 3.使用handler延迟，不断scrollTo
 
-四、事件分发
+## 四、事件分发
 
 
 
