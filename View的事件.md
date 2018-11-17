@@ -20,8 +20,20 @@ getScrollX:
 ### 3.使用handler延迟，不断scrollTo
 
 ## 四、事件分发
+1.dispatchTouchEvent、onInterceptTouchEvent、onTouchEvent的关系
+`
+public boolean dispatchTouchEvent(MotionEvent ev) {
+  boolean consume=false;
+  if(onInterceptTouchEvent(ev)){
+    consume=onTouchEvent(ev);
+ }else{
+    consume=child.dispatchTouchEvent(ev);
+ }
+ return consume;
+}
+`
 
-
+2.事件分发的流程图
 
 
 
