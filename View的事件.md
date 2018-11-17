@@ -21,6 +21,7 @@ getScrollX:
 
 ## 四、事件分发
 1.dispatchTouchEvent、onInterceptTouchEvent、onTouchEvent的关系
+
 `
 public boolean dispatchTouchEvent(MotionEvent ev) {
   boolean consume=false;
@@ -35,6 +36,7 @@ public boolean dispatchTouchEvent(MotionEvent ev) {
 
 2.事件分发的流程图
 
+![事件分发](https://github.com/RangerAnan/AndroidReView/blob/master/image/view/事件分发.png       )
 
 
 
