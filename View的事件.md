@@ -1,13 +1,10 @@
 ## 一、概念
-getLeft：
+getLeft、getX、getTranlsationX的含义
+![位置概念](https://github.com/RangerAnan/AndroidReView/blob/master/image/view/transationX含义.png       )
 
-getX:
+getRawX:与原点的绝对坐标
 
-getTranlsationX:
-
-getRawX:
-
-getScrollX:
+getScrollX:滑动距离，从左向右滑动为负
 
 
 ## 二、滑动方式
