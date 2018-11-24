@@ -37,7 +37,7 @@ getScrollX:滑动距离，从左向右滑动为负
 
 3.特殊事件：mOnTouchListener
 
-若View设置了mOnTouchListener,则onTouch会被调用，然而它的onTouchEvent不会被调用。
+若View设置了mOnTouchListener,则onTouch会被调用，然而它的onTouchEvent不会被调用。换句话说，onTouch会屏蔽onTouchEvent.
 
 
 
