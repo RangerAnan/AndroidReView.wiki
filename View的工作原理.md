@@ -17,6 +17,7 @@ MeasureSpec意为测量规格，包含SpecMode测试模式，和SpecSize测量�
 ### 1.getMeasuredWidth与getWidth的区别
 getMeasuredWidth形成于onMeasure方法中，getWidth形成于onLayout中。绝大部分情况，两者相等。特殊情况下不等：
 比如：
+
 （1）重写了其中View的layout方法，导致最终宽高比测量宽高大100px
 `public void layout(int l,int t,int r,int b){
    super.layout(l,t,r+100,b);
